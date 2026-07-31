@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi 👋, I'm Roshan Pradhan
 
-<!--
-**roshanpn12345-netizen/roshanpn12345-netizen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE (AI & ML) @ Malla Reddy University
 
-Here are some ideas to get you started:
+💻 Currently Learning
+- C Programming
+- Python
+- Git & GitHub
+- Data Structures & Algorithms
+- AI & Machine Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Goals
+- Build real-world projects
+- Contribute to Open Source
+- Become an AI Engineer
+
+📍 Hyderabad, India
+
+## 🌐 Connect with me
+
+- LinkedIn: https://www.linkedin.com/in/roshan-pradhan-8b8b623a5
